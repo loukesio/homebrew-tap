@@ -3,8 +3,8 @@ class Paperwatch < Formula
 
   desc "Automatically rename downloaded scientific papers using DOI/arXiv metadata"
   homepage "https://github.com/loukesio/paperwatch"
-  url "https://github.com/loukesio/paperwatch/archive/refs/tags/v0.2.1.tar.gz"
-  sha256 "2254e86aacf9effa289cb21512e94a84ff3e8ac9b11a11c3e0c97b1b63f9aa38"
+  url "https://github.com/loukesio/paperwatch/archive/refs/tags/v0.2.2.tar.gz"
+  sha256 "ffd2f9ef5674f272e3dd033b1187c8070af39227f6514507ef57a85512dfc8fa"
   license "MIT"
   head "https://github.com/loukesio/paperwatch.git", branch: "main"
 
